@@ -1,5 +1,8 @@
 # juni-electron-app
 
+> **Gestion : locale** (sans Jira ni Confluence) — voir skill `local-project-mode`. Préfixe d'ID : `EL`.
+> Backlog dans `docs/backlog/` ; l'historique Jira (projet JUNI, fermé en décembre 2026) y a été importé le 2026-12-01 et garde ses numéros `JUNI-NNNN`.
+
 Application desktop **macOS uniquement** pour Kagron (wrapper Electron). Windows/Linux utilisent la PWA de juni-app. Aucune logique metier - tout est dans juni-app (webapp).
 
 ## Stack

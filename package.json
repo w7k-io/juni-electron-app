@@ -41,7 +41,7 @@
     "@playwright/test": "^1.65.1",
     "@tsconfig/node22": "^22.0.7",
     "@types/jest": "^30.0.0",
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.4",
     "electron": "^43.8.7",
     "glob": "^14.0.3",
     "jest": "^30.5.2",
